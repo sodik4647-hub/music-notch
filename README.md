@@ -35,19 +35,17 @@ The equalizer may ask for permission to record system audio. Audio is analyzed l
 
 ## Yandex Music likes
 
-Choose **Connect Yandex Music (likes)…** from the menu bar and follow the prompts. This optional feature asks you to paste an OAuth token or redirect URL; treat it like a password and do not share it. The token is stored in a local file at `~/Library/Application Support/MusicNotch/yandex_token`, with permissions restricted to your user account. Disconnecting the account removes that file. The app contacts Yandex services to authenticate, look up tracks, and synchronize likes.
+Choose **Connect Yandex Music (likes)…** from the menu bar and follow the prompts. This optional feature asks you to paste an OAuth token or redirect URL; treat it like a password and do not share it. The token is stored in a local file at ~/Library/Application Support/MusicNotch/yandex_token, with permissions restricted to your user account. Disconnecting the account removes that file. The app contacts Yandex services to authenticate, look up tracks, and synchronize likes.
 
 ## Build from source
 
-Install Apple's Command Line Tools (`xcode-select --install`), then run:
+Install Apple's Command Line Tools (xcode-select --install), then run:
 
-```sh
-git clone https://github.com/sodik4647-hub/music-notch.git
-cd music-notch
-./build.sh
-```
+    git clone https://github.com/sodik4647-hub/music-notch.git
+    cd music-notch
+    bash build.sh
 
-The bundled `adapter.zip` is unpacked automatically on the first build. The script builds and ad-hoc signs `Music Notch.app` for the current Mac's architecture. Move the app to Applications before launching it so that launch at login points to its permanent location.
+The bundled adapter.zip is unpacked automatically on the first build. The script builds and ad-hoc signs Music Notch.app for the current Mac's architecture. Move the app to Applications before launching it so that launch at login points to its permanent location.
 
 ## How it works
 
